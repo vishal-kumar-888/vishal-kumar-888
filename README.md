@@ -1,177 +1,82 @@
-  ##                                 Hi, I'm Vishal Kumar 👋
+# Hi, I'm Vishal Kumar 👋
 
-### Backend Developer | C++ DSA | Node.js | TypeScript
+### Backend Developer | Node.js | TypeScript | PostgreSQL
 
-I build backend applications and practice **Data Structures & Algorithms in C++**.
+I'm a BCA graduate (2025), focused on building backend applications, REST APIs, authentication systems, and database-driven services.
 
-Currently focused on **backend engineering, REST APIs, authentication, databases, real-time systems, Docker, and system design**.
+I enjoy solving problems with C++ and contributing to open-source projects.
 
----
-
-## 🚀 About Me
-
-* 💻 Backend development with **Node.js & TypeScript**
-* 🧠 Practicing **Data Structures & Algorithms in C++**
-* 🏗️ Building real-world backend projects
-* 🔐 Working with authentication, authorization, and secure APIs
-* ⚡ Exploring **Redis, Socket.IO, Docker, and scalable backend architecture**
-* 🎯 Goal: Become a strong **Backend / Software Engineer**
+- 🔭 Building backend projects with Node.js and TypeScript
+- 🌱 Learning backend architecture, PostgreSQL, Redis, and system design
+- 💻 Solved 180+ problems on LeetCode
+- 🤝 Interested in open-source contributions and collaborative development
+- 🎯 Looking for entry-level Backend Developer / Software Engineer opportunities
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Languages
+**Languages:** TypeScript, JavaScript, C++, SQL
 
-* C++
-* TypeScript
-* JavaScript
-* SQL
+**Backend:** Node.js, Express.js, REST APIs, Socket.IO, JWT, OAuth 2.0
 
-### Backend
+**Databases:** PostgreSQL, MongoDB, Mongoose, Redis
 
-* Node.js
-* Express.js
-* REST APIs
-* Socket.IO
-* JWT Authentication
-
-### Databases & Caching
-
-* MongoDB
-* Mongoose
-* Redis
-
-### DevOps & Tools
-
-* Docker
-* Git
-* GitHub
-* Linux
-* Postman
+**Tools:** Git, GitHub, Docker, Postman
 
 ---
 
-## 🔥 Featured Projects
+## 🚀 Featured Projects
 
-### 🛠️ HelperSathi
+### E-Commerce Backend
+Backend application with product, user, order, authentication, and payment functionality.
 
-A home-services marketplace backend connecting **customers with local service providers** such as electricians, plumbers, carpenters, and other skilled workers.
+- Tech: Node.js, TypeScript, Express, PostgreSQL, Stripe
+- Live Demo: https://ecommerce-l7lf.onrender.com
+- Repository: https://github.com/vishal-kumar-888/Ecommerce
 
-**Tech:** TypeScript · Node.js · Express.js · MongoDB · Mongoose · JWT · Argon2
+### Real-Time Chat Application
+Real-time messaging backend exploring Socket.IO and messaging functionality.
 
-**Highlights:**
+### AI YouTube Automation
+AI-powered script generation and automated video creation workflow.
 
-* User registration and login
-* Customer and Worker roles
-* JWT authentication
-* Worker profiles
-* Service and job management architecture
-* Controller → Service → Repository architecture
-* MongoDB data modeling with Mongoose
-
-➡️ [View HelperSathi](https://github.com/vishal-kumar-888/HelperSathi)
+### Helper Saathi
+A home-services marketplace connecting customers with local service providers.
 
 ---
 
-### 💬 Real-Time Chat Application
+## 🌟 Open Source Contributions
 
-A backend-focused real-time chat system built to explore **WebSockets, Redis, authentication, and scalable backend architecture**.
+### Zod
+- Contributed a fix for [Issue #6677](https://github.com/colinhacks/zod/issues/6677).
+- **Merged commit:** [`5adeeb6`](https://github.com/vishal-kumar-888/zod/commit/5adeeb6defe671de776b43215453436820e84199)
+- Fixed the missing `origin` field in `$ZodIssueInvalidStringFormat`.
 
-**Tech:** Node.js · TypeScript · Express.js · Socket.IO · Redis · MongoDB
-
-**Highlights:**
-
-* Real-time messaging
-* Conversation/room-based communication
-* User presence
-* Typing indicators
-* Message delivery/read status
-* JWT authentication
-* Rate limiting and security middleware
-* Redis Pub/Sub for multi-instance Socket.IO architecture
-
-➡️ [View Chat Application](https://github.com/vishal-kumar-888/Chat_App)
+### Debuginator
+- Worked on backend deploys API endpoints.
+- Implemented POST and GET `/deploys` routes using Fastify.
+- Worked with TypeScript and backend route registration.
 
 ---
 
-### 🧠 C++ DSA Practice
+## 🧠 LeetCode & Problem Solving
 
-A collection of Data Structures & Algorithms problems solved in **C++** from platforms including LeetCode, GeeksforGeeks, and HackerRank.
+- **180+ problems solved**
+- Earned the **50 Days Badge**
+- Earned the **100 Days Badge**
+- Language: C++
 
-**Topics:**
-
-* Arrays
-* Binary Search
-* Linked Lists
-* Trees
-* Graphs
-* Sliding Window
-* Two Pointers
-* Prefix Sum
-* Bit Manipulation
-* Recursion
-* Math
-
-🎯 Goal: **500+ problems**
-
-➡️ [View DSA Repository](https://github.com/vishal-kumar-888/cpp-dsa-practice)
+[Visit my LeetCode Profile](https://leetcode.com/u/vishal_kumar_888/)
 
 ---
 
-## 📊 DSA Progress
+## 📫 Connect With Me
 
-**170+ problems documented in my DSA repository**
-
-```text
-C++ DSA
-│
-├── Arrays
-├── Binary Search
-├── Linked List
-├── Trees
-├── Graphs
-├── Sliding Window
-├── Two Pointers
-├── Prefix Sum
-├── Bit Manipulation
-└── Recursion
-```
+- GitHub: https://github.com/vishal-kumar-888
+- LinkedIn: https://linkedin.com/in/vishal-kumar-089865384/
+- LeetCode: https://leetcode.com/u/vishal_kumar_888/
 
 ---
 
-## 📚 Currently Learning
-
-* Advanced Data Structures & Algorithms
-* Backend System Design
-* Scalable REST APIs
-* Redis & Caching
-* Docker & Containerization
-* Database Design
-* Distributed Systems fundamentals
-* CI/CD
-
----
-
-## 📈 GitHub Activity
-
-- 🧠 C++ Data Structures & Algorithms
-- ⚙️ Node.js & TypeScript Backend Development
-- 🛠️ HelperSathi
-- 💬 Real-Time Chat Backend
-- 🐳 Docker & Backend Infrastructure
-  
----
-
-## 🤝 Connect With Me
-
-* 💼 [LinkedIn](https://www.linkedin.com/in/vishal-kumar-089865384/)
-* 🐙 [GitHub](https://github.com/vishal-kumar-888)
-
----
-
-### 💡 What I'm Working Toward
-
-> Building reliable backend systems, improving my problem-solving skills, and continuously learning how to design scalable software.
-
-⭐ Thanks for visiting my profile!
+*Always learning, building, and contributing.*
